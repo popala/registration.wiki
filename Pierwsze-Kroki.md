@@ -2,7 +2,7 @@
 ## Pierwsze Uruchomienie Programu
 Pierwsze uruchomienie programu otwiera ekran tworzenia lub otwierania pliku:
 
-[[https://github.com/popala/registration/blob/develop/Wiki/new-file.png|alt=Nowy plik]]
+[[https://github.com/popala/registration/blob/develop/Wiki/new-file.png|alt=Nowy plik/Otwórz istniejący plik]]
 
 Tutaj należy wpisać prostą nazwę która będzie później łatwa do odszyfrowania, np.: "konkurs-2016".
 
