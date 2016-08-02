@@ -5,3 +5,4 @@ Większość konkursów modelarskich oferuje rejestrację drogą elektroniczną 
 Osobiście sugeruję używanie Google Forms jako że są łatwe w obsłudze i pozwalają na ściągnięcie danych w formacie CSV.  Mają one kilka opcji takich jak np. zamknięcie rejestracji czy potwierdzenia zgłoszenia przez e-mail.
 
 ## Import Danych
+[TODO]
